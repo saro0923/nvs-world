@@ -2,7 +2,7 @@
 // SHOP SETTINGS: edit these to match your shop.
 // ─────────────────────────────────────────────────────────────
 export const shop = {
-  name: 'NVS World',
+  name: 'NVS EXOTICS',
 
   // One line under the page title on the front page. Leave empty to hide.
   tagline: 'Food, toys and care for dogs, cats, birds, fish and small pets.',
@@ -16,25 +16,25 @@ export const shop = {
 
   // WhatsApp Business number WITH country code, e.g. '+91 98765 43210'.
   // Leave empty to turn ordering off (the site shows a message instead).
-  whatsappNumber: '',
+  whatsappNumber: '+91 63748 06636',
 
   // Currency for prices: 'INR', 'USD', 'AED', ...
   currency: 'INR',
 
   // Full website address once it's live (used in WhatsApp product links).
   // Leave empty to use whatever address the site is opened from.
-  siteUrl: '',
+  siteUrl: 'https://nvs-world.sarosure2330.workers.dev',
 
   // Shown in the footer. Leave any of these empty to hide them.
   address: '',
   mapsUrl: '', // "Get directions" link
-  phone: '',
+  phone: '+91 63748 06636',
   openingHours: '', // e.g. 'Mon–Sun: 9:00 AM – 9:00 PM'
   email: '',
 
   // Social links shown in the top bar and footer, e.g.
   // { label: 'Instagram', url: 'https://www.instagram.com/yourshop/' }
-  socialLinks: [],
+  socialLinks: [{ label: 'Instagram', url: 'https://www.instagram.com/nvs_exotics_tn_55/' }],
 
   // Brands you sell, shown in the "Brands available" section above the footer.
   // Logos go in /public/brand. Leave logo empty to show the name as text.
