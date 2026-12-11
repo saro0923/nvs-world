@@ -1,0 +1,453 @@
+/* Admin area: plain, practical, follows the light/dark theme. */
+.admin {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.admin-loading {
+  padding: 2rem var(--gutter);
+  color: var(--muted);
+}
+.admin-bar {
+  background: var(--bar-bg);
+  color: var(--bar-text);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.admin-bar__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.5rem var(--gutter);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+}
+.admin-bar__brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.admin-bar__brand span {
+  font-weight: 500;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  padding: 0.15rem 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  vertical-align: 0.25em;
+  margin-left: 0.35rem;
+}
+.admin-bar nav {
+  display: flex;
+  gap: 1.25rem;
+}
+.admin-bar nav a {
+  text-decoration: none;
+  padding: 0.5rem 0;
+  font-weight: 500;
+}
+.admin-bar nav a.active,
+.admin-bar nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+.admin-bar__right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.admin-bar .admin-link-button {
+  color: inherit;
+}
+
+.admin-main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem var(--gutter) 4rem;
+}
+.admin-main h1 {
+  font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.4rem);
+  margin: 0;
+}
+.admin-main h2 {
+  font-size: 1.35rem;
+  margin: 0 0 0.75rem;
+}
+.admin-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+}
+.admin-panel {
+  background: var(--page);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: clamp(1rem, 0.7rem + 1vw, 1.5rem);
+  margin-bottom: 1rem;
+}
+.admin-narrow {
+  max-width: 30rem;
+  margin: 2rem auto;
+}
+.admin-empty {
+  text-align: center;
+  padding: 2.5rem 1rem;
+}
+.admin-muted {
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin: 0.5rem 0 0;
+}
+.admin-message {
+  padding: 0.7rem 0.9rem;
+  margin: 0 0 1rem;
+  border-left: 3px solid;
+  background: var(--page);
+}
+ul.admin-message {
+  padding-left: 1.75rem;
+}
+.admin-message--ok {
+  border-color: var(--ok);
+}
+.admin-message--error {
+  border-color: var(--warn);
+  color: var(--warn);
+}
+
+.admin-form {
+  display: grid;
+  gap: 1rem;
+}
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+.field > span {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+.field input,
+.field select,
+.field textarea,
+.slug-input,
+.color-rows input[type='text'],
+.image-box__alt input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.75rem;
+  background: var(--page);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  font: inherit;
+}
+.field textarea {
+  resize: vertical;
+}
+.slug-input {
+  display: flex;
+  align-items: center;
+  padding: 0 0 0 0.75rem;
+}
+.slug-input span {
+  color: var(--muted);
+  white-space: nowrap;
+}
+.slug-input input {
+  border: 0;
+  background: transparent;
+  padding-left: 0.15rem;
+  min-height: 42px;
+}
+.slug-input:focus-within {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+}
+.slug-input input:focus-visible {
+  outline: none;
+}
+
+.admin-grid {
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 760px) {
+  .admin-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .admin-grid h2,
+  .field--wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.admin-link-button {
+  background: none;
+  border: 0;
+  padding: 0.5rem 0.25rem;
+  min-height: 44px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+.admin-link-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.danger,
+.admin-link-button.danger {
+  color: var(--warn);
+}
+
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.switch input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--text);
+}
+
+/* Product list */
+.admin-search {
+  max-width: 22rem;
+  margin-bottom: 1rem;
+}
+.admin-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.admin-row {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  background: var(--page);
+  padding: 0.6rem 0.9rem 0.6rem 0.6rem;
+}
+@media (min-width: 760px) {
+  .admin-row {
+    grid-template-columns: 64px 1fr auto auto;
+  }
+}
+.admin-row__thumb {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  aspect-ratio: 4 / 5;
+  background: var(--tile);
+  overflow: hidden;
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-decoration: none;
+  text-align: center;
+}
+.admin-row__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.admin-row__name {
+  font-weight: 600;
+  text-decoration: none;
+}
+.admin-row__name:hover {
+  text-decoration: underline;
+}
+.admin-row__meta {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.admin-row__toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  grid-column: 1 / -1;
+}
+@media (min-width: 760px) {
+  .admin-row__toggles {
+    grid-column: auto;
+  }
+}
+.admin-row--category {
+  grid-template-columns: 1fr 6rem auto;
+  padding: 0.75rem 1rem;
+}
+.admin-inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem;
+}
+.admin-inline-form .field {
+  flex: 1 1 16rem;
+}
+
+/* Photo boxes */
+.image-boxes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.75rem;
+}
+.image-box {
+  display: grid;
+  gap: 0.4rem;
+  align-content: start;
+}
+.image-box__photo {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: var(--tile);
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 0.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.image-box__photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.image-box__main {
+  position: absolute;
+  left: 0.4rem;
+  top: 0.4rem;
+  background: var(--button-bg);
+  color: var(--button-text);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.45rem;
+}
+.image-box__alt input {
+  min-height: 38px;
+  font-size: 0.875rem;
+  padding: 0.4rem 0.55rem;
+}
+.image-box__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.image-box__actions button {
+  flex: 1 0 auto;
+  min-height: 36px;
+  padding: 0.25rem 0.5rem;
+  background: var(--page);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.image-box__actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.image-box__drop {
+  aspect-ratio: 4 / 5;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 0.25rem;
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: 600;
+  border: 2px dashed var(--border);
+  background: var(--page);
+  cursor: pointer;
+}
+.image-box__drop:hover,
+.image-box__drop.is-dragging {
+  border-color: var(--text);
+}
+.image-box--add input:focus-visible + .image-box__drop,
+.image-box__drop:focus-within {
+  outline: 3px solid var(--focus);
+}
+.image-box__plus {
+  font-size: 2.25rem;
+  line-height: 1;
+  font-weight: 400;
+}
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--line);
+  border-top-color: var(--text);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.color-rows {
+  list-style: none;
+  margin: 0.75rem 0 0.25rem;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+  max-width: 38rem;
+}
+.color-rows .switch {
+  flex: none;
+}
+.color-rows li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.color-rows input[type='color'] {
+  width: 44px;
+  height: 44px;
+  padding: 2px;
+  border: 1px solid var(--border);
+  background: var(--page);
+  flex: none;
+}
+
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  position: sticky;
+  bottom: 0;
+  padding: 0.85rem 0;
+  background: var(--page);
+  border-top: 1px solid var(--line);
+}
