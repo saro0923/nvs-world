@@ -6,19 +6,19 @@
 [data-theme='light'] {
   color-scheme: light;
   --page: #ffffff; /* page and top bar */
-  --tile: #f6f1ea; /* behind product photos */
+  --tile: #f4f1e6; /* behind product photos (logo cream) */
   --text: #1a1a1a;
   --text-soft: #444444;
   --muted: #6b6b6b;
   --line: #e6e6e6;
   --border: #cfcfcf;
-  --button-bg: #b4501c; /* warm pet-shop orange */
+  --button-bg: #1e522d; /* NVS logo green */
   --button-text: #ffffff;
-  --button-hover: #8f3f15;
-  --accent-soft: #fbeadf; /* behind the "Shop by pet" buttons */
+  --button-hover: #163e22;
+  --accent-soft: #e6eee2; /* behind the "Shop by pet" buttons */
   --disabled-bg: #e4e4e4;
   --disabled-text: #5c5c5c;
-  --footer-bg: #faf6f1;
+  --footer-bg: #f6f4ec;
   --ok: #1f7a3e;
   --warn: #c62828;
   --focus: #2563eb;
@@ -33,10 +33,10 @@
   --muted: #9e9e9e;
   --line: #2a2a2a;
   --border: #3d3d3d;
-  --button-bg: #f29a5e;
-  --button-text: #1a1a1a;
-  --button-hover: #f5b588;
-  --accent-soft: #3a2619;
+  --button-bg: #9fd0a9;
+  --button-text: #10261a;
+  --button-hover: #bfe0c5;
+  --accent-soft: #1c2e21;
   --disabled-bg: #2b2b2b;
   --disabled-text: #a3a3a3;
   --footer-bg: #0b0b0b;
@@ -186,10 +186,8 @@ button {
 .brand__logo {
   display: block;
   height: 44px;
-  width: auto;
-  background: #ffffff;
-  border-radius: 6px;
-  padding: 2px;
+  width: 44px;
+  border-radius: 50%;
 }
 @media (min-width: 900px) {
   .brand__logo {
@@ -1391,10 +1389,8 @@ button {
 }
 .footer__logo {
   width: 104px;
-  height: auto;
-  background: #ffffff;
-  border-radius: 8px;
-  padding: 4px;
+  height: 104px;
+  border-radius: 50%;
 }
 .footer__heading {
   font-size: 0.95rem;

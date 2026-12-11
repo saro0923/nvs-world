@@ -56,7 +56,7 @@ export function Header() {
             <span className={`bars${open ? ' is-open' : ''}`} aria-hidden="true" />
           </button>
           <Link to="/" className="brand" aria-label={`${shop.name}, home`}>
-            {shop.logo ? <img src={shop.logo} alt="" className="brand__logo" width="57" height="44" /> : null}
+            {shop.logo ? <img src={shop.logo} alt="" className="brand__logo" width="48" height="48" /> : null}
             <span className="brand__name">{shop.name}</span>
           </Link>
         </div>

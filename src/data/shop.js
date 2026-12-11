@@ -12,7 +12,7 @@ export const shop = {
 
   // Shop logo shown in the top bar and footer (put the file in /public/brand).
   // Leave empty to show the shop name only.
-  logo: '',
+  logo: '/brand/nvs-logo.webp',
 
   // WhatsApp Business number WITH country code, e.g. '+91 98765 43210'.
   // Leave empty to turn ordering off (the site shows a message instead).

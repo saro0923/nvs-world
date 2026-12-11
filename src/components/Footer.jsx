@@ -10,7 +10,7 @@ export function Footer() {
     <footer className="footer" id="contact">
       <div className="footer__inner">
         <div className="footer__about">
-          {shop.logo ? <img src={shop.logo} alt={`${shop.name} logo`} className="footer__logo" width="104" height="80" loading="lazy" /> : null}
+          {shop.logo ? <img src={shop.logo} alt={`${shop.name} logo`} className="footer__logo" width="104" height="104" loading="lazy" /> : null}
           <div>
             <p className="footer__name">{shop.name}</p>
             <p className="footer__note">Pet food, toys and accessories. Orders are placed on WhatsApp; stock, delivery and payment are confirmed in the chat.</p>
